@@ -33,6 +33,19 @@
 </p>
 
 <p align="center">
+  If Transcribber looks useful to you, give it a star before you install it. Stars help other people find the project.
+</p>
+
+<p align="center">
+  <a href="https://github.com/maystudios/Transcribber">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/star-dark.svg">
+      <img src="docs/star-light.svg" width="880" alt="Drawing of the top of this GitHub page: an arrow points from a dictation pill saying 'Click Star at the top of this page' to the Star button, next to Watch and Fork.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <img src="docs/demo.webp" width="880" alt="Staged product film of Transcribber for Windows 11. It opens with: Free voice typing for Windows 11, free and open source, no API key, runs on your Claude Code or Codex subscription. Then it says: press any key you like, talk, press it again, with the example keys F9, Pause and Ctrl+Shift+Space; Ctrl+Shift+Space turn into the dictation pill, the words appear in a terminal while the pill shows voice bars and live text, Transcribber fixes a changed word with Backspace, presses Enter and shows Done. Then the pill grows into the end card.">
 </p>
 
@@ -59,17 +72,6 @@ It types the way a keyboard does. The window keeps its focus, nothing is pasted,
 </p>
 
 ## Quick start
-
-If Transcribber looks useful to you, give it a star before you install it. Stars help other people find the project.
-
-<p align="center">
-  <a href="https://github.com/maystudios/Transcribber">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/star-dark.svg">
-      <img src="docs/star-light.svg" width="880" alt="Drawing of the top of this GitHub page: an arrow points from a dictation pill saying 'Click Star at the top of this page' to the Star button, next to Watch and Fork.">
-    </picture>
-  </a>
-</p>
 
 You need 64-bit Windows 11, a microphone and an internet connection.
 
