@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176" font-family="'Segoe UI Variable Text','Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans',Helvetica,Arial,sans-serif">
+  <rect x="1" y="1" width="878" height="174" rx="12" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+  <text x="32" y="57" font-size="20" fill="#59636e">maystudios <tspan dx="2">/</tspan> <tspan dx="2" font-weight="600" fill="#1f2328">Transcribber</tspan></text>
+  <g fill="#f6f8fa" stroke="#d1d9e0">
+    <rect x="540.5" y="32.5" width="92" height="35" rx="6"/>
+    <rect x="644.5" y="32.5" width="80" height="35" rx="6"/>
+    <rect x="744.5" y="32.5" width="104" height="35" rx="6"/>
+  </g>
+  <g font-size="15" font-weight="600" fill="#1f2328">
+    <text x="586.5" y="55" text-anchor="middle">Watch</text>
+    <text x="684.5" y="55" text-anchor="middle">Fork</text>
+    <text x="796" y="55">Star</text>
+  </g>
+  <path d="M779.00 41.50L781.35 47.26L787.56 47.72L782.80 51.74L784.29 57.78L779.00 54.50L773.71 57.78L775.20 51.74L770.44 47.72L776.65 47.26Z" fill="none" stroke="#c8613f" stroke-width="1.75" stroke-linejoin="round"/>
+  <rect x="737" y="25" width="119" height="50" rx="12" fill="none" stroke="#c8613f" stroke-width="3"/>
+  <rect x="250.75" y="108.75" width="374" height="40" rx="20" fill="#111113" stroke="#d9d3c6" stroke-width="1.5"/>
+  <g fill="#ffffff">
+    <rect x="270" y="124.25" width="3" height="9" rx="1.5"/>
+    <rect x="276" y="121.75" width="3" height="14" rx="1.5"/>
+    <rect x="282" y="118.75" width="3" height="20" rx="1.5"/>
+    <rect x="288" y="122.75" width="3" height="12" rx="1.5"/>
+    <rect x="294" y="120.25" width="3" height="17" rx="1.5"/>
+    <rect x="300" y="117.75" width="3" height="22" rx="1.5"/>
+    <rect x="306" y="122.25" width="3" height="13" rx="1.5"/>
+    <rect x="312" y="118.75" width="3" height="20" rx="1.5"/>
+    <rect x="318" y="123.75" width="3" height="10" rx="1.5"/>
+    <rect x="324" y="120.75" width="3" height="16" rx="1.5"/>
+    <rect x="330" y="118.25" width="3" height="21" rx="1.5"/>
+    <rect x="336" y="122.75" width="3" height="12" rx="1.5"/>
+    <rect x="342" y="124.75" width="3" height="8" rx="1.5"/>
+  </g>
+  <text x="362" y="134" font-size="15" fill="#a9a9ad"><tspan font-weight="600" fill="#ffffff">Click Star</tspan> at the top of this page</text>
+  <g fill="none" stroke="#c8613f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M641 129C728 132 792 124 796 87"/>
+    <path d="M787 95.500L796.300 85.500L804 96.500"/>
+  </g>
+</svg>

@@ -60,6 +60,17 @@ It types the way a keyboard does. The window keeps its focus, nothing is pasted,
 
 ## Quick start
 
+If Transcribber looks useful to you, give it a star before you install it. Stars help other people find the project.
+
+<p align="center">
+  <a href="https://github.com/maystudios/Transcribber">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/star-dark.svg">
+      <img src="docs/star-light.svg" width="880" alt="Drawing of the top of this GitHub page: an arrow points from a dictation pill saying 'Click Star at the top of this page' to the Star button, next to Watch and Fork.">
+    </picture>
+  </a>
+</p>
+
 You need 64-bit Windows 11, a microphone and an internet connection.
 
 1. Sign in to at least one of the two CLIs.
