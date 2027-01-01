@@ -1,5 +1,18 @@
 <h1 align="center">Transcribber</h1>
 
+<p align="center">
+  If Transcribber looks useful to you, give it a star before you install it. Stars help other people find the project.
+</p>
+
+<p align="center">
+  <a href="https://github.com/maystudios/Transcribber">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/star-dark.svg">
+      <img src="docs/star-light.svg" width="880" alt="Drawing of the top of this GitHub page: an arrow points from a dictation pill saying 'Click Star at the top of this page' to the Star button, next to Watch and Fork.">
+    </picture>
+  </a>
+</p>
+
 > [!CAUTION]
 > **Unofficial research project. Using it can get your Claude or ChatGPT account suspended.**
 >
@@ -30,19 +43,6 @@
   <a href="#how-it-works">How it works</a> ·
   <a href="docs/usage.md">Manual</a> ·
   <a href="#faq">FAQ</a>
-</p>
-
-<p align="center">
-  If Transcribber looks useful to you, give it a star before you install it. Stars help other people find the project.
-</p>
-
-<p align="center">
-  <a href="https://github.com/maystudios/Transcribber">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/star-dark.svg">
-      <img src="docs/star-light.svg" width="880" alt="Drawing of the top of this GitHub page: an arrow points from a dictation pill saying 'Click Star at the top of this page' to the Star button, next to Watch and Fork.">
-    </picture>
-  </a>
 </p>
 
 <p align="center">
